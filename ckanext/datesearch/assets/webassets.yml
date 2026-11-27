@@ -1,5 +1,4 @@
 daterangepicker-bs3:
-  filters: cssrewrite
   output: ckanext-datesearch/%(version)s-daterangepicker.css
   contents:
     - css/daterangepicker-bs3.css
