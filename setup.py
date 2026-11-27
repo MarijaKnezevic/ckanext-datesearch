@@ -1,39 +1,13 @@
-from setuptools import setup, find_packages
-import sys, os
+from setuptools import setup
 
-version = '0.0'
-
+# Project metadata lives in pyproject.toml. setup.py only remains for the
+# Babel message extractors used by `python setup.py extract_messages`.
 setup(
-	name='ckanext-datesearch',
-	version=version,
-	description="",
-	long_description="""\
-	""",
-	classifiers=[], # Get strings from http://pypi.python.org/pypi?%3Aaction=list_classifiers
-	keywords='',
-	author='',
-	author_email='',
-	url='',
-	license='',
-	packages=find_packages(exclude=['ez_setup', 'examples', 'tests']),
-	namespace_packages=['ckanext', 'ckanext.datesearch'],
-	include_package_data=True,
-	zip_safe=False,
-	install_requires=[
-		# -*- Extra requirements: -*-
-	],
-	entry_points=\
-	"""
-        [ckan.plugins]
-	# Add plugins here, eg
-	# myplugin=ckanext.datesearch:PluginClass
-    datesearch=ckanext.datesearch.plugin:DateSearchPlugin
-	""",
     message_extractors={
-        'ckanext': [
-            ('**.py', 'python', None),
-            ('**.js', 'javascript', None),
-            ('**/templates/**.html', 'ckan', None),
+        "ckanext": [
+            ("**.py", "python", None),
+            ("**.js", "javascript", None),
+            ("**/templates/**.html", "ckan", None),
         ],
-	}
+    },
 )

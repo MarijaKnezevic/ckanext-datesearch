@@ -1,8 +1,15 @@
 daterangepicker-bs3:
+  filters: cssrewrite
+  output: ckanext-datesearch/%(version)s-daterangepicker.css
   contents:
     - css/daterangepicker-bs3.css
 
 daterangepicker-module:
+  filters: rjsmin
+  output: ckanext-datesearch/%(version)s-daterangepicker.js
+  extra:
+    preload:
+      - base/main
   contents:
     - js/moment.js
     - js/daterangepicker.js
